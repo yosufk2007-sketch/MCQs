@@ -1,0 +1,17 @@
+C:\Users\HP\source\repos\mcq\mcq\bin\Debug\net8.0-windows\mcq.exe
+C:\Users\HP\source\repos\mcq\mcq\bin\Debug\net8.0-windows\mcq.deps.json
+C:\Users\HP\source\repos\mcq\mcq\bin\Debug\net8.0-windows\mcq.runtimeconfig.json
+C:\Users\HP\source\repos\mcq\mcq\bin\Debug\net8.0-windows\mcq.dll
+C:\Users\HP\source\repos\mcq\mcq\bin\Debug\net8.0-windows\mcq.pdb
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.Form1.resources
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.vbproj.GenerateResource.cache
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.AssemblyInfo.vb
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.vbproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.dll
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\refint\mcq.dll
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.pdb
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.genruntimeconfig.cache
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\ref\mcq.dll
+C:\Users\HP\source\repos\mcq\mcq\obj\Debug\net8.0-windows\mcq.Form2.resources
